@@ -1,0 +1,57 @@
+.navbar-home {
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  /* width: 100%;
+  position: absolute; */
+}
+
+.navbar {
+  background-color: rgb(38, 38, 38);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  position: absolute;
+}
+
+.second-nav {
+  background-color: transparent;
+  padding: 10px 20px;
+}
+
+.button {
+  background-color: #61b964;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 2px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.blue-button {
+  background-color: rgb(105, 105, 206);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 2px 2px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.animations {
+  margin-top: 0;
+}

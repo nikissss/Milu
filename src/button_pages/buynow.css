@@ -1,0 +1,49 @@
+.navbar {
+    background-color: rgb(38, 38, 38);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+}
+
+.sidenav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.sidenav img {
+    width: 30px;
+    height: 35px;
+    background-color: rgb(61, 61, 61);
+}
+
+.button {
+    background-color: rgb(61, 61, 61);
+    border-radius: 0px;
+}
+
+.left {
+    width: 800px;
+}
+
+.right {
+    width: 300px;
+}
+
+.checking {
+    flex-direction: row;
+    text-align: center;
+}
+
+.billing {
+    border: solid 1px rgb(225, 225, 225);
+    text-align: left;
+}
+
+p {
+    font-size: 15px;
+}

@@ -1,0 +1,195 @@
+/* GLOBAL STYLING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.App {
+  scroll-behavior: smooth;
+}
+
+/* HERO SECTION - centered and larger image */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* center the content horizontally */
+  padding: 100px 50px;
+  background-color: #f5f5f5;
+  gap: 70px;
+  /* increased gap between image and content */
+}
+
+.hero-left img {
+  width: 550px;
+  /* increased image size */
+  border-radius: 10px;
+}
+
+.hero-right {
+  max-width: 600px;
+}
+
+.hero-right h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #100f0f;
+}
+
+.hero-right ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-bottom: 30px;
+}
+
+.hero-right ul li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.cta-btn {
+  padding: 15px 40px;
+  background-color: #2a31e7;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #4c5bff;
+}
+
+/* BLOG / PORTFOLIO / SHOP SECTION */
+.bps-section {
+  text-align: center;
+  padding: 100px 50px;
+  background-color: #ffffff;
+}
+
+.bps-title {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.shop-highlight {
+  color: #0c0c0c;
+}
+
+.bps-subtitle {
+  font-size: 18px;
+  margin-bottom: 50px;
+  color: #666;
+}
+
+.bps-images {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  /* increased gap for larger images */
+  flex-wrap: wrap;
+}
+
+.bps-images img {
+  width: 500px;
+  /* increased image size */
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.bps-images img:hover {
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1200px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 40px;
+    /* reduce gap on smaller screens */
+  }
+
+  .hero-left img {
+    width: 100%;
+    max-width: 500px;
+    /* slightly smaller for mobile */
+  }
+
+  .hero-right {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .bps-images img {
+    width: 90%;
+    max-width: 500px;
+    /* ensures large images stay responsive */
+  }
+}
+
+/* BOTTOM SECTION (from screenshot) */
+.bottom-section {
+  position: relative;
+  width: 100%;
+  margin-top: 100px;
+}
+
+.bottom-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.85);
+  /* small dim effect like screenshot */
+}
+
+.bottom-content {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.bottom-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.highlight-yellow {
+  background: #ffcc33;
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: #000;
+}
+
+.get-milu-btn {
+  margin-top: 25px;
+  padding: 15px 40px;
+  background: #6e80ff;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.get-milu-btn:hover {
+  background: #8695ff;
+}
+
+.bottom-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  white-space: nowrap;
+  /* ❗ forces text into one line */
+}
