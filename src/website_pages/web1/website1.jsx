@@ -8,12 +8,98 @@ export default function Website1() {
             <nav className='navbar web1-nav'>
                 <div className='left-nav'>
                     <img src={require('../../assets/M.png')}></img>
-                    <button>HOME</button>
-                    <button>PAGES</button>
-                    <button>PORTFOLIO</button>
-                    <button>SHOP</button>
-                    <button>BLOG</button>
-                    <button>ELEMENTS</button>
+                    {/* <button>HOME</button> */}
+                    <div className="relative group">
+                        <button className="font-semibold transition">
+                            HOME
+                        </button>
+                        <div className="absolute left-0 mt-2 w-40 bg-white rounded-xl shadow-lg border 
+                        opacity-0 scale-95 invisible
+                        group-hover:opacity-100 group-hover:scale-100 group-hover:visible
+                        transition duration-200">
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">MAIN HOME</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">HOME II</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">HOME III</a>
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">HOME BLOCKS</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">AGENCY</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">APP PRESENTATION</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">INTERACTIVE PAGES</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">ONE-PAGE</a>
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">COMING SOON</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">LANDING</a>
+                        </div>
+                    </div>
+                    {/* <button>PAGES</button> */}
+                    <div className="relative group">
+                        <button className="font-semibold transition">
+                            PAGES
+                        </button>
+                        <div className="absolute left-0 mt-2 w-40 bg-white rounded-xl shadow-lg border 
+                        opacity-0 scale-95 invisible
+                        group-hover:opacity-100 group-hover:scale-100 group-hover:visible
+                        transition duration-200">
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">ABOUT US</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">ABOUT ME</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">OUR TEAM</a>
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">OUR SERVICES</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">PRICING PLANS</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">CONTACT US</a>
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">FAQ</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">OUR CLIENTS</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">COMING SOON</a>
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">MAINTENANCE</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">CUSTOM 404</a>
+                        </div>
+                    </div>
+                    {/* <button>PORTFOLIO</button> */}
+                    <div className="relative group">
+                        <button className="font-semibold transition">
+                            PORTFOLIO
+                        </button>
+                        <div className="absolute left-0 mt-2 w-40 bg-white rounded-xl shadow-lg border 
+                        opacity-0 scale-95 invisible
+                        group-hover:opacity-100 group-hover:scale-100 group-hover:visible
+                        transition duration-200">
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">PORTFOLIO TYPES</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">PORTFOLIO LAYOUTS</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">SINGLE WORKS</a>
+                        </div>
+                    </div>
+                    {/* <button>SHOP</button> */}
+                    <div className="relative group">
+                        <button className="font-semibold transition">
+                            SHOP
+                        </button>
+                        <div className="absolute left-0 mt-2 w-40 bg-white rounded-xl shadow-lg border 
+                        opacity-0 scale-95 invisible
+                        group-hover:opacity-100 group-hover:scale-100 group-hover:visible
+                        transition duration-200">
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">LAYOUTS</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">GRID</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">SINGLE PRODUCT</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">PAGES</a>
+                        </div>
+                    </div>
+                    {/* <button>BLOG</button> */}
+                    <div className="relative group">
+                        <button className="font-semibold transition">
+                            BLOG
+                        </button>
+                        <div className="absolute left-0 mt-2 w-40 bg-white rounded-xl shadow-lg border 
+                        opacity-0 scale-95 invisible
+                        group-hover:opacity-100 group-hover:scale-100 group-hover:visible
+                        transition duration-200">
+                            <a href="#section1" className="block px-4 py-2 hover:bg-gray-100">STANDARD</a>
+                            <a href="#section2" className="block px-4 py-2 hover:bg-gray-100">GRID</a>
+                            <a href="#section3" className="block px-4 py-2 hover:bg-gray-100">POST FORMATS</a>
+                        </div>
+                    </div>
+                    {/* <button>ELEMENTS</button> */}
+                    <div className="relative group">
+                        <button className="font-semibold transition">
+                            ELEMENTS
+                        </button>
+                    </div>
                 </div>
                 <div className='right-nav'>
                     <button className='bluebutton'>Start Now</button>
