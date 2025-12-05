@@ -16,7 +16,7 @@ import Website1 from './website_pages/web1/website1';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    {/* <BrowserRouter>
+    <BrowserRouter>
 
       <Routes>
         <Route path="/" element={
@@ -32,9 +32,10 @@ root.render(
         } />
 
         <Route path="/buynow" element={<BuyNow />} />
+        <Route path="/website1" element={<Website1 />} />
       </Routes>
-    </BrowserRouter> */}
-    <Website1/>
+    </BrowserRouter>
+    {/* <Website1/> */}
   </React.StrictMode>
 );
 

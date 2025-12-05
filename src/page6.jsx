@@ -19,7 +19,6 @@ export default function Page6() {
                 <img src={require('./assets/trolley.jpg')} alt="Card 3" className="card-image" />
                 <p>E-commerce Ready</p>
             </div>
-
         </div>
     )
 }

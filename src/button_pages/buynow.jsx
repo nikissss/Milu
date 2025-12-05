@@ -8,9 +8,9 @@ export default function BuyNow() {
                 <div className='navbar'>
                     <img src={require('../assets/envato.png')} alt="Logo" className="w-32 mt-2 ml-4 mb-2" />
                     <div className='sidenav'>
-                        <button className="button">Create an Envato account</button>
+                        <button className="button1">Create an Envato account</button>
                         <img src={require('../assets/cart.png')} />
-                        <button className="button">Sign In</button>
+                        <button className="button1">Sign In</button>
                     </div>
                 </div>
             </nav>

@@ -1,16 +1,30 @@
-.navbar {
-    background-color: rgb(238, 236, 236);
+.web1-nav {
+    background-color: rgb(247, 247, 247);
     position: relative;
     height: 70px;
     justify-content: space-between !important;
     box-shadow: none;
-    padding-top: 10px;
+    padding-top: 20px;
+}
+
+.home {
+    display: flex;
+}
+
+.text-home {
+    background-color: rgb(247, 247, 247);
+    padding: 100px;
+}
+
+.image-home {
+    background-color: rgb(247, 247, 247)
 }
 
 .left-nav {
     display: flex;
     justify-content: space-between;
     gap: 30px;
+    padding-left: 30px;
 }
 
 .right-nav {
@@ -35,9 +49,130 @@ button {
     color: white;
     padding: 0px 20px 0px 20px;
 }
-.yellowbutton {
-    background-color: rgb(220, 213, 107);
+
+.home-bluebutton {
+    background-color: rgb(92, 92, 216);
     border-radius: 20px;
     color: white;
-    padding: 0px 20px 0px 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.home-bluebutton:hover {
+    background-color: rgb(72, 72, 196);
+}
+
+.home-yellowbutton {
+    background-color: rgb(231, 215, 95);
+    border-radius: 20px;
+    color: white;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.home-yellowbutton:hover {
+    background-color: rgb(211, 195, 75);
+}
+
+.home-cards {
+    padding: 100px;
+    display: flex;
+    gap: 0px;
+}
+
+/* Page 2 */
+.home-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px -5px rgba(0, 0, 0, 0.1);
+}
+
+.home-card img {
+    width: 100px;
+    border-radius: 10px;
+}
+
+.home3 {
+    display: flex;
+}
+
+.text-home3 {
+    padding: 100px;
+}
+
+
+/* PAGE 5 */
+.home-card5 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 20px;
+    gap: 15px;
+    border-radius: 10px;
+}
+
+.card-home5 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-home5 img {
+    width: 100px;
+    border-radius: 10px;
+}
+
+/* Page 6 */
+.text-home6 {
+    padding: 70px;
+    width: 70%;
+
+}
+
+.image-home6 {
+    justify-content: normal;
+}
+
+.progress-bar {
+    width: 80%;
+    background-color: #efeeee;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 10px;
+    background-color: rgb(211, 195, 75);
+    width: 0;
+    border-radius: 13px;
+    transition: width 2s ease-in-out;
+}
+
+/* Page 8 */
+.card-container-home8 {
+    padding: 70px;
+}
+.card-home8 {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 430px;
+    min-height: 350px;
+}
+.card-home8:hover {
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease-in-out;
 }

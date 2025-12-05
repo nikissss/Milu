@@ -21,9 +21,11 @@
     background-color: rgb(61, 61, 61);
 }
 
-.button {
+.button1 {
     background-color: rgb(61, 61, 61);
     border-radius: 0px;
+    padding: 5px;
+    color: white;
 }
 
 .left {
